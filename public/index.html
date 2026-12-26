@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitOrbit · Repository explorer</title>
+<meta name="description" content="Explore a public GitHub repository as a 3D solar system. Compare folder sizes, find files and follow JavaScript imports.">
+<link rel="icon" href="orbit.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="./" class="logo"><img src="orbit.svg" width="39" height="39" alt="">GitOrbit</a>
+<form id="load"><input id="url" aria-label="Public GitHub repository" autocomplete="off" spellcheck="false" placeholder="GitHub URL or owner/repo" required><button id="go">Explore <span>↗</span></button></form>
+<nav><button id="sample">Example</button><a href="https://github.com/M-Ibrahim182/GitOrbit">Source ↗</a></nav>
+</header>
+<div id="status" role="status" hidden></div>
+<main>
+<section id="space" aria-label="Orbit map">
+<div id="sky"></div><div id="labels"></div>
+<div class="intro"><div class="tag"><i></i><span id="tag">EXAMPLE SNAPSHOT</span></div>
+<h1><a id="repo" target="_blank" rel="noopener"></a></h1>
+<div id="stats"></div><button id="up" hidden></button></div>
+<div id="tip" hidden></div>
+<div id="dock"><span id="help">Drag to orbit · Scroll to zoom</span>
+<div class="tools">
+<button id="motion" title="Pause motion" aria-label="Pause motion">Ⅱ</button>
+<button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button>
+<button id="reset" title="Recenter" aria-label="Recenter">◎</button>
+</div></div>
+</section>
+<aside>
+<div class="row"><h2>Explorer</h2><button id="share">Copy link ↗</button></div>
+<div id="crumbs"></div>
+<input type="search" aria-label="Find files in this folder and subfolders" id="find" placeholder="Search files and folders" autocomplete="off">
+<div class="row meta"><span id="count"></span><select id="sort" aria-label="Sort entries"><option value="size">Largest first</option><option value="name">Name A–Z</option><option value="count">File count</option></select></div>
+<div id="list"></div>
+<div id="detail" hidden></div>
+<div class="foot" id="foot"></div>
+</aside>
+</main>
+<script src="app.js" defer></script></body></html>

@@ -1,0 +1,14 @@
+{
+  "name": "gitorbit-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --outfile=public/app.js",
+    "test": "node --test",
+    "start": "python -m http.server 8080 --directory public --bind 127.0.0.1"
+  },
+  "dependencies": {"three": "0.180.0"},
+  "devDependencies": {"esbuild": "0.28.2"}
+}
