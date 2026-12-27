@@ -1,0 +1,56 @@
+[
+  {
+    "day": 3,
+    "repo": "GitOrbit",
+    "message": "feat: filter recursive searches by one or more file extensions",
+    "date": "2026-12-30",
+    "before": "c7aef405a22ed5101e77208218f6b52a238205a2",
+    "after": "7739e918b580e57eb72d7d8ec0f568aec37e6df9",
+    "sha256": "ffb10ae81e9e72e722902ac2c5d2a6aea22cc8020e828665e4e1983243384bdb"
+  },
+  {
+    "day": 6,
+    "repo": "GitOrbit",
+    "message": "feat: show a language breakdown by repository bytes",
+    "date": "2027-01-02",
+    "before": "7739e918b580e57eb72d7d8ec0f568aec37e6df9",
+    "after": "c39fd19c07224eccee0c4c3786b53d879c99a68e",
+    "sha256": "892cbb92b01f4161108bfa166d3d28ca0ccde61c18cf57744d5aa1baed35d7b2"
+  },
+  {
+    "day": 8,
+    "repo": "GitOrbit",
+    "message": "feat: add a persistent light theme for the file explorer",
+    "date": "2027-01-04",
+    "before": "c39fd19c07224eccee0c4c3786b53d879c99a68e",
+    "after": "7c2df59c6ad97ab722a924d84e198314578f0312",
+    "sha256": "3e8b76f9bd5008a67da5d49d2a8c231c0b0bdf103614c78d651e02a62b6cf2dc"
+  },
+  {
+    "day": 11,
+    "repo": "GitOrbit",
+    "message": "perf: avoid sorting large folders twice and pause offscreen rendering",
+    "date": "2027-01-07",
+    "before": "7c2df59c6ad97ab722a924d84e198314578f0312",
+    "after": "a1503a09621bcd3920a3caed109248605ba3ab5c",
+    "sha256": "77786211861a1d6f143e14ff2f12a51554f8557ab75a7be216250f593b89d469"
+  },
+  {
+    "day": 14,
+    "repo": "GitOrbit",
+    "message": "feat: save the current orbit and visible labels as a PNG",
+    "date": "2027-01-10",
+    "before": "a1503a09621bcd3920a3caed109248605ba3ab5c",
+    "after": "d4aa396aa34e2649e192cf85c34c65b6e58bcce3",
+    "sha256": "ea11a89b9306323266e5961cde4bdec39c2c2e8a7a4cf5a46adc992e1e96b0af"
+  },
+  {
+    "day": 15,
+    "repo": "GitOrbit",
+    "message": "feat: navigate search results and folders with the keyboard",
+    "date": "2027-01-11",
+    "before": "d4aa396aa34e2649e192cf85c34c65b6e58bcce3",
+    "after": "e01716eb243e13a17c1f8a1cc7742039679a1887",
+    "sha256": "45e573d1ae41d1da0e9a5f85b236cdcc60684be8db7d5cf0e14d3c6021bc63bf"
+  }
+]
