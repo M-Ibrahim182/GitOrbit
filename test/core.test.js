@@ -30,3 +30,13 @@ test('example is a full metadata snapshot',()=>{
  assert.match(data.ref,/^[0-9a-f]{40}$/)
  assert.equal(indexFiles(data.files).get('').count,216)
 })
+
+import {matcher} from '../src/core.js'
+test('extension search handles multiple suffixes, directories and case',()=>{
+ const match=matcher('lib/ ext:.js ext:TS')
+ assert.ok(match('Lib/Index.JS',false))
+ assert.ok(match('lib/test.ts',false))
+ assert.equal(match('lib/test.ts',true),false)
+ assert.equal(match('lib/test.tsx',false),false)
+ assert.equal(match('test.ts',false),false)
+})

@@ -1,4 +1,4 @@
-import {parseRepo,indexFiles,format,encodePath,imports,bySize} from './core.js'
+import {matcher,parseRepo,indexFiles,format,encodePath,imports,bySize} from './core.js'
 import sample from './sample.json'
 import {createMap,palette} from './map.js'
 
@@ -99,7 +99,8 @@ function openItem(node){
 function renderList(keep=false){
   const query=$('find').value.trim().toLowerCase()
   const prefix=folder.path?folder.path+'/':''
-  const items=query?[...nodes.values()].filter(n=>n.path!==folder.path&&n.path.startsWith(prefix)&&n.path.slice(prefix.length).toLowerCase().includes(query)):folder.children.slice()
+  const matches=matcher(query)
+  const items=query?[...nodes.values()].filter(n=>n.path!==folder.path&&n.path.startsWith(prefix)&&matches(n.path.slice(prefix.length),n.dir)):folder.children.slice()
   const sort=$('sort').value
   items.sort(sort==='size'?bySize:sort==='name'?(a,b)=>a.name.localeCompare(b.name):(a,b)=>b.count-a.count||bySize(a,b))
   $('count').textContent=items.length+' '+(query?'matches':'entries')

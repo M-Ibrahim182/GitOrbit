@@ -13,6 +13,8 @@ Explore a public GitHub repository as a 3D solar system. Find out what takes up 
 3. Follow **lib/application.js**. Use the back control to return or press Escape to close the inspector.
 4. Enter a public repository as `owner/repo` or paste its GitHub URL. Search recursively, sort by size or file count and copy a link to the current path.
 
+Use `ext:js` to find JavaScript files, or `lib/ ext:ts ext:tsx` for multiple suffixes under matching paths. Search applies to the explorer list.
+
 ## Reading the map
 
 The center represents the current directory. Each planet is a direct child. Radius increases on a compressed scale with total file bytes. Planet colors match explorer icons. Orbits, rings and the asteroid belt are decorative. The map shows up to twelve entries by size. The list includes the rest.

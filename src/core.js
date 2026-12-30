@@ -69,3 +69,16 @@ export function format(bytes){
 }
 export const encodePath=path=>path.split('/').map(encodeURIComponent).join('/')
 export const bySize=(a,b)=>b.size-a.size||a.name.localeCompare(b.name)
+
+export function matcher(query){
+  const filters=[],words=[]
+  for(const token of query.toLowerCase().trim().split(/\s+/)){
+    if(token.startsWith('ext:')&&token.length>4)filters.push('.'+token.slice(4).replace(/^\./,''))
+    else words.push(token)
+  }
+  const needle=words.join(' ')
+  return (path,dir)=>{
+    const name=path.toLowerCase()
+    return name.includes(needle)&&(!filters.length||(!dir&&filters.some(x=>name.endsWith(x))))
+  }
+}
